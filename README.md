@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/70b3d34b-6cfe-4ae2-aa4d-fe232ca9de77" />
+<img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/70b3d34b-6cfe-4ae2-aa4d-fe232ca9de77" />
 
 # OFFAI STUDIO
 **100% Offline Edge-AI Vision Studio — Train, Annotate & Infer Locally on Your Hardware**
