@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Offai Studio Logo" width="110" />
+<img width="912" height="299" alt="{DBE11ABC-3BC2-491B-AE5D-78D0E82DC7ED}" src="https://github.com/user-attachments/assets/666a7c0b-3e71-4ccb-9976-1a4b42faaf58"/>
+
 
 # OFFAI STUDIO
 **100% Offline Edge-AI Vision Studio — Train, Annotate & Infer Locally on Your Hardware**
