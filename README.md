@@ -45,7 +45,7 @@
 ## 📥 Download & Installation
 
 ### 1. ดาวน์โหลดตัวติดตั้ง (Windows 10 / 11 x64)
-เข้าไปที่หน้า **[GitHub Releases](https://github.com/film12345698700-code/Offai_studio/releases/latest)** และดาวน์โหลดไฟล์:
+เข้าไปที่หน้า **[GitHub Releases](https://github.com/film12345698700-code/Offai_Studio/releases/latest)** และดาวน์โหลดไฟล์:
 * `OffaiStudio_Setup_v1.0.0.exe`
 * `SHA256SUMS.txt` *(สำหรับตรวจสอบความถูกต้องของไฟล์)*
 
