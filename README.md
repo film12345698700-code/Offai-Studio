@@ -5,8 +5,8 @@
 # OFFAI STUDIO
 **100% Offline Edge-AI Vision Studio — Train, Annotate & Infer Locally on Your Hardware**
 
-[![Version](https://img.shields.io/badge/Release-v1.0.0-FF6B00?style=for-the-badge&logo=github)](https://github.com/film12345698700-code/offai_studio/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/film12345698700-code/offai_studio/releases/latest)
+[![Version](https://img.shields.io/badge/Release-v1.0.0-FF6B00?style=for-the-badge&logo=github)](https://github.com/film12345698700-code/Offai_Studio/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/film12345698700-code/Offai_Studio/releases/latest)
 [![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20Burn%20WGPU-DEA584?style=for-the-badge&logo=rust)](https://burn.dev/)
 [![UI](https://img.shields.io/badge/UI-Flutter%20Desktop-02569B?style=for-the-badge&logo=flutter)](https://flutter.dev/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Air--Gapped%20Offline-10B981?style=for-the-badge)](#)
